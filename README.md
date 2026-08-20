@@ -36,4 +36,4 @@ Uma aplicação Web Full Stack desenvolvida para o gerenciamento de produtos (CR
 ### Passos:
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/crud-api.git](https://github.com/SEU_USUARIO/crud-api.git)
+   git clone [https://github.com/Afonsopffs/crud-api.git](https://github.com/Afonsopffs/crud-api.git)
